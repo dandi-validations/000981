@@ -1,0 +1,79 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 03:50:45,712 [    INFO] Validating 47 files
+2026-12-13 03:50:55,802 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:50:56,350 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:50:56,645 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:50:56,697 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:50:57,155 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:50:57,185 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:50:57,876 [    INFO] [1/47] sub-20220630-h6/sub-20220630-h6_ses-20220630_ophys.nwb: 2 issues
+2026-12-13 03:50:58,259 [    INFO] [2/47] sub-20220630-h3/sub-20220630-h3_ses-20220630_ophys.nwb: 2 issues
+2026-12-13 03:50:58,489 [    INFO] [3/47] sub-20220428-m4/sub-20220428-m4_ses-20220428_ophys.nwb: 2 issues
+2026-12-13 03:50:58,574 [    INFO] [4/47] sub-20220327-h2/sub-20220327-h2_ses-20220327_ophys.nwb: 2 issues
+2026-12-13 03:50:59,038 [    INFO] [5/47] sub-20220327-h4/sub-20220327-h4_ses-20220327_ophys.nwb: 2 issues
+2026-12-13 03:50:59,193 [    INFO] [6/47] sub-20221014-m2/sub-20221014-m2_ses-20221014_ophys.nwb: 2 issues
+2026-12-13 03:51:02,509 [    INFO] [7/47] sub-20220329-m10/sub-20220329-m10_ses-20220329_ophys.nwb: 2 issues
+2026-12-13 03:51:03,091 [    INFO] [8/47] sub-20220701-m1/sub-20220701-m1_ses-20220701_ophys.nwb: 2 issues
+2026-12-13 03:51:04,203 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:51:04,904 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:51:11,396 [    INFO] [9/47] sub-20220427-h4/sub-20220427-h4_ses-20220427_ophys.nwb: 2 issues
+2026-12-13 03:51:12,303 [    INFO] [10/47] sub-20221014-m5/sub-20221014-m5_ses-20221014_ophys.nwb: 2 issues
+2026-12-13 03:51:16,376 [    INFO] [11/47] sub-20220427-h6/sub-20220427-h6_ses-20220427_ophys.nwb: 2 issues
+2026-12-13 03:51:17,075 [    INFO] [12/47] sub-20220403-m3/sub-20220403-m3_ses-20220403_ophys.nwb: 2 issues
+2026-12-13 03:51:17,352 [    INFO] [13/47] sub-20220630-h7/sub-20220630-h7_ses-20220630_ophys.nwb: 2 issues
+2026-12-13 03:51:17,396 [    INFO] [14/47] sub-20220329-m7/sub-20220329-m7_ses-20220329_ophys.nwb: 2 issues
+2026-12-13 03:51:17,535 [    INFO] [15/47] sub-20220630-h2/sub-20220630-h2_ses-20220630_ophys.nwb: 2 issues
+2026-12-13 03:51:17,666 [    INFO] [16/47] sub-20220427-h2/sub-20220427-h2_ses-20220427_ophys.nwb: 2 issues
+2026-12-13 03:51:22,649 [    INFO] [17/47] sub-20220428-m5/sub-20220428-m5_ses-20220428_ophys.nwb: 2 issues
+2026-12-13 03:51:30,301 [    INFO] [18/47] sub-20220630-h8/sub-20220630-h8_ses-20220630_ophys.nwb: 2 issues
+2026-12-13 03:51:32,713 [    INFO] [19/47] sub-20220701-m4/sub-20220701-m4_ses-20220701_ophys.nwb: 2 issues
+2026-12-13 03:51:36,635 [    INFO] [20/47] sub-20220403-h2/sub-20220403-h2_ses-20220403_ophys.nwb: 2 issues
+2026-12-13 03:51:38,328 [    INFO] [21/47] sub-20220329-m8/sub-20220329-m8_ses-20220329_ophys.nwb: 2 issues
+2026-12-13 03:51:38,434 [    INFO] [22/47] sub-20220428-m1/sub-20220428-m1_ses-20220428_ophys.nwb: 2 issues
+2026-12-13 03:51:38,576 [    INFO] [23/47] sub-20220329-m9/sub-20220329-m9_ses-20220329_ophys.nwb: 2 issues
+2026-12-13 03:51:38,652 [    INFO] [24/47] sub-20221014-m4/sub-20221014-m4_ses-20221014_ophys.nwb: 2 issues
+2026-12-13 03:51:38,686 [    INFO] [25/47] sub-20220427-h5/sub-20220427-h5_ses-20220427_ophys.nwb: 2 issues
+2026-12-13 03:51:41,649 [    INFO] [26/47] sub-20221006-h2/sub-20221006-h2_ses-20221006_ophys.nwb: 2 issues
+2026-12-13 03:51:43,378 [    INFO] [27/47] sub-20220403-h3/sub-20220403-h3_ses-20220403_ophys.nwb: 2 issues
+2026-12-13 03:51:43,586 [    INFO] [28/47] sub-20220701-m2/sub-20220701-m2_ses-20220701_ophys.nwb: 2 issues
+2026-12-13 03:51:52,133 [    INFO] [29/47] sub-20220630-h5/sub-20220630-h5_ses-20220630_ophys.nwb: 2 issues
+2026-12-13 03:51:52,754 [    INFO] [30/47] sub-20220701-m5/sub-20220701-m5_ses-20220701_ophys.nwb: 2 issues
+2026-12-13 03:51:58,121 [    INFO] [31/47] sub-20220427-h7/sub-20220427-h7_ses-20220427_ophys.nwb: 2 issues
+2026-12-13 03:51:58,391 [    INFO] [32/47] sub-20220428-m6/sub-20220428-m6_ses-20220428_ophys.nwb: 2 issues
+2026-12-13 03:51:58,733 [    INFO] [33/47] sub-20220329-m6/sub-20220329-m6_ses-20220329_ophys.nwb: 2 issues
+2026-12-13 03:51:58,879 [    INFO] [34/47] sub-20220701-m6/sub-20220701-m6_ses-20220701_ophys.nwb: 2 issues
+2026-12-13 03:51:59,009 [    INFO] [35/47] sub-20221014-m3/sub-20221014-m3_ses-20221014_ophys.nwb: 2 issues
+2026-12-13 03:52:03,248 [    INFO] [36/47] sub-20221014-m1/sub-20221014-m1_ses-20221014_ophys.nwb: 2 issues
+2026-12-13 03:52:03,987 [    INFO] [37/47] sub-20220427-h8/sub-20220427-h8_ses-20220427_ophys.nwb: 2 issues
+2026-12-13 03:52:07,679 [    INFO] [38/47] sub-20220428-m3/sub-20220428-m3_ses-20220428_ophys.nwb: 2 issues
+2026-12-13 03:52:12,786 [    INFO] [39/47] sub-20220630-h4/sub-20220630-h4_ses-20220630_ophys.nwb: 2 issues
+2026-12-13 03:52:13,653 [    INFO] [40/47] sub-20220427-h3/sub-20220427-h3_ses-20220427_ophys.nwb: 2 issues
+2026-12-13 03:52:18,128 [    INFO] [41/47] sub-20220403-m1/sub-20220403-m1_ses-20220403_ophys.nwb: 2 issues
+2026-12-13 03:52:18,272 [    INFO] [42/47] sub-20220427-h11/sub-20220427-h11_ses-20220427_ophys.nwb: 2 issues
+2026-12-13 03:52:19,981 [    INFO] [43/47] sub-20221006-h1/sub-20221006-h1_ses-20221006_ophys.nwb: 2 issues
+2026-12-13 03:52:31,137 [    INFO] [44/47] sub-20220427-h9/sub-20220427-h9_ses-20220427_ophys.nwb: 2 issues
+2026-12-13 03:52:32,759 [    INFO] [45/47] sub-20220428-m2/sub-20220428-m2_ses-20220428_ophys.nwb: 2 issues
+2026-12-13 03:52:33,437 [    INFO] [46/47] sub-20220701-m3/sub-20220701-m3_ses-20220701_ophys.nwb: 2 issues
+2026-12-13 03:52:33,566 [    INFO] [47/47] sub-20221014-m6/sub-20221014-m6_ses-20221014_ophys.nwb: 2 issues
+2026-12-13 03:52:34,695 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 141
+By severity:
+  WARNING: 94
+  INFO: 47
+By validator:
+  nwbinspector: 94
+  dandi: 47
+By standard:
+  N/A: 94
+  DANDI-LAYOUT: 47
+2026-12-13 03:52:34,695 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.50.43Z-4075.log
+2026-12-13 03:52:35,271 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.52.35Z-16074.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
